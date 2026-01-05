@@ -1,0 +1,342 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background: url();
+    width: 100%;
+    height: 65px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+    align-items: center;
+    padding: 0 50px;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+}
+
+.menu a {
+    text-decoration: none;
+    margin: 0 10px;
+    text-transform: uppercase;
+    font-size: 18px;
+    font-weight: bold;
+    color: blue;
+}
+
+/* HAMBURGER MENU (MOBILE) */
+.hamburger {
+    display: none;
+    font-size: 30px;
+    color: red;
+    cursor: pointer;
+}
+
+.banner {
+    /* background: rebeccapurple; */
+    /* background: linear-gradient(to right,yellow,green,pink); */
+    background-image: url();
+    width: 100%;
+    height: 500px;
+    background-position: center;
+    background-size: cover;
+    margin-top: 45px;
+}
+
+.banner h1 {
+    text-align: center;
+    font-size: 40px;
+    background: white;
+    color: rgb(220, 18, 136);
+    text-transform: uppercase;
+    position: relative;
+    top: 40%;
+    margin: auto;
+    width: 50%;
+}
+
+.news {
+    background: #ff2b85;
+    width: 100%;
+    height: 50px;
+    color: white;
+}
+
+.news marquee {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 50px;
+}
+
+.about {
+    padding: 150px 200px;
+    text-align: center;
+    background: rgb(245, 239, 239);
+}
+
+.about h2 {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-family: cursive;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    text-shadow: 3px 3px 3px blue;
+    margin-bottom: 10px;
+    color: green;
+}
+
+.about p {
+    line-height: 20px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    font-family: cursive;
+    margin-bottom: 10px;
+}
+
+.about button {
+    width: 200px;
+    height: 33px;
+    background: red;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    box-shadow: 4px 3px 3px black;
+    text-transform: uppercase;
+
+}
+
+.press {
+    padding: 150px 200px;
+    text-align: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url(/image/about-foodpanda.webp);
+    color: white;
+    background-attachment: fixed;
+
+}
+
+.press h2 {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-family: cursive;
+    text-shadow: 3px 3px 3px red;
+    margin-bottom: 10px;
+}
+
+.press p {
+    line-height: 20px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    font-family: cursive;
+    margin-bottom: 10px;
+}
+
+.press button {
+    width: 200px;
+    height: 33px;
+    background: red;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 4px 3px 3px black;
+
+}
+
+.team {
+    padding: 140px 200px;
+    text-align: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.8)), url(/image/about-foodpanda.webp);
+    color: rgb(162, 81, 135);
+    background-attachment: fixed;
+
+}
+
+.team h2 {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-family: cursive;
+    text-shadow: 3px 3px 3px rgb(199, 9, 142);
+    margin-bottom: 10px;
+}
+
+.team p {
+    line-height: 20px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    font-family: cursive;
+    margin-bottom: 10px;
+}
+
+.team button {
+    width: 200px;
+    height: 33px;
+    background: red;
+    border: none;
+    border-radius: 10px;
+    color: rgb(229, 236, 230);
+    box-shadow: 4px 3px 3px black;
+}
+
+.contact {
+    padding: 140px 200px;
+    text-align: center;
+    background: #ff2b85;
+}
+
+.testimonials {
+    padding: 100px 50px;
+    text-align: center;
+    background: #f9f9f9;
+    
+
+}
+
+.testimonials h2 {
+    color: rgb(9, 83, 117);
+    margin-bottom: 30px;
+
+
+}
+
+.testimonials .cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+}
+
+.testimonials .card {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+.site-footer {
+    background-color: #0c0c0c96;
+    color: #ecf0f1;
+    font-family: Arial, sans-serif;
+    padding: 40px 0 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 40px;
+}
+.footer-column {
+    flex: 1;
+    padding: 0 15px;
+    min-width: 200px;
+}
+    .site-footer h3 {
+        color: #3498db;
+        font-size: 18px;
+        margin-bottom: 20px;
+        font-weight: bold;
+    }
+    .site-footer ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    .site-footer ul li {
+        margin-bottom: 8px;
+    }
+
+    .site-footer a {
+        color: #bdc3c7;
+        text-decoration: none;
+    }
+
+    .site-footer a:hover {
+        color: #3498db;
+    }
+
+    .footer-bottom {
+        border-top: 1px solid #475a6c;
+        text-align: center;
+        padding: 15px 20px;
+        font-size: 14px;
+        color: #bdc3c7;
+    }
+    /* responsive design */
+
+    /* tablets */
+    @media (max-width: 992){
+        nav {
+            padding: 0 20px;
+        }
+        .menu a{
+            font-size: 16px;
+            margin: 0 6px;
+        }
+        .about, .press, .team, .contact {
+            padding: 100px 80px;
+        }
+    }
+
+    /* mobile menu */
+    @media (max-width: 768px) {
+        .menu {
+            display: none;
+            flex-direction: column;
+            background: white;
+            position: absolute;
+            top: 65px;
+            right: 0px;
+            width: 100%;
+            text-align: center;
+            padding: 20px 0;
+            border-top: 1px solid #ddd;
+        }
+        .menu.show {
+            display: flex;
+        }
+
+        .hamburger {
+            display: block;
+        }
+
+        .banner h2 {
+            font-size: 32px;
+            width: 90%;
+        }
+
+        .about,
+        .press,
+        .team,
+        .contact {
+            padding: 80px 40px;
+        }
+
+        .footer-container {
+            grid-template-columns: 1fr 1fr;
+            text-align: left;
+        }
+    }
+
+    /* small mobile */
+    @media (max-width:480px){
+        .banner {
+            height: 300px;
+        }
+        .banner h2 {
+            font-size: 26px;
+        }
+        .about, .press, .team, .contact {
+            padding: 60px 20px;
+        }
+        .footer-container {
+            grid-template-columns: 1fr;
+            text-align: center;
+        }
+    }
+
+
+
+
+
